@@ -341,7 +341,10 @@
       box-shadow:0 4px 8px rgba(212,165,116,0.2);
     }
 
-    .current-status{ margin-top:34px; max-width:750px; }
+    .updates-section{ padding:0 3vw 3vw; box-sizing:border-box; }
+    .current-status{ max-width:1800px; margin:0 auto; padding-top:3vw; border-top:1px solid var(--border-light); }
+    .earlier-updates summary{ cursor:pointer; margin-left:20px; color:#666; font-size:clamp(15px,1.3vw,17px); }
+    .earlier-updates[open] summary{ margin-bottom:12px; }
     .current-status h3{ font-size:clamp(22px,2vw,28px); font-weight:700; margin-bottom:16px; color:#1a1a1a; letter-spacing:-0.5px; }
     .status-list{ list-style:none; padding-left:40px; }
     .status-list li{
@@ -418,6 +421,8 @@
       .header-social{ justify-content:center; order:3; width:100%; }
 
       .content-card{ flex-direction:column; padding:20px; gap:30px; }
+      .updates-section{ padding:0 20px 20px; }
+      .current-status{ padding-top:20px; }
       .image-section{ flex:1; width:100%; max-width:400px; margin:0 auto; }
       .image-caption{ font-size:10px; bottom:5px; right:5px; padding:3px 6px; }
 
@@ -595,17 +600,24 @@
           </div>
         </div>
       </div>
+      </div>
+    </div>
 
-        <div class="current-status">
-          <h3>Recent Updates:</h3>
+    <section class="updates-section" aria-label="Recent updates">
+      <div class="current-status">
+        <h3>Recent Updates:</h3>
+        <ul class="status-list">
+          <li>[Dec 2026] <span class="paper-title"><em><a href="https://arxiv.org/abs/2603.12366" target="_blank" rel="noopener noreferrer">Sinkhorn-Drifting Generative Models</a></em></span> was accepted to <span class="conference-name">AAAI 2027</span></li>
+          <li>[Dec 2026] Passed my Ph.D. preliminary exam and advanced to candidacy!</li>
+          <li>[Oct 2026] <span class="paper-title"><em><a href="https://arxiv.org/abs/2509.22592" target="_blank" rel="noopener noreferrer">OT-MeanFlow3D: Bridging Optimal Transport and Meanflow for Efficient 3D Point Cloud Generation</a></em></span> was accepted to <span class="conference-name">WACV 2027</span></li>
+          <li>[Nov 2025] <span class="paper-title"><em><a href="https://arxiv.org/abs/2511.06530" target="_blank" rel="noopener noreferrer">Better Datasets Start From RefineLab: Automatic Optimization for High-Quality Dataset Refinement</a></em></span> was accepted to <span class="conference-name">AAAI 2026</span></li>
+          <li>[May 2025] Soooooo happy and glad to join
+            <a href="https://skolouri.github.io/" target="_blank" rel="noopener noreferrer">Prof. Soheil Kolouri</a>'s lab!
+          </li>
+        </ul>
+        <details class="earlier-updates">
+          <summary>Earlier updates</summary>
           <ul class="status-list">
-            <li>[Dec 2026] <span class="paper-title"><em><a href="https://arxiv.org/abs/2603.12366" target="_blank" rel="noopener noreferrer">Sinkhorn-Drifting Generative Models</a></em></span> was accepted to <span class="conference-name">AAAI 2027</span></li>
-            <li>[Dec 2026] Passed my Ph.D. preliminary exam and advanced to candidacy!</li>
-            <li>[Oct 2026] <span class="paper-title"><em><a href="https://arxiv.org/abs/2509.22592" target="_blank" rel="noopener noreferrer">OT-MeanFlow3D: Bridging Optimal Transport and Meanflow for Efficient 3D Point Cloud Generation</a></em></span> was accepted to <span class="conference-name">WACV 2027</span></li>
-            <li>[Nov 2025] <span class="paper-title"><em><a href="https://arxiv.org/abs/2511.06530" target="_blank" rel="noopener noreferrer">Better Datasets Start From RefineLab: Automatic Optimization for High-Quality Dataset Refinement</a></em></span> was accepted to <span class="conference-name">AAAI 2026</span></li>
-            <li>[May 2025] Soooooo happy and glad to join
-              <a href="https://skolouri.github.io/" target="_blank" rel="noopener noreferrer">Prof. Soheil Kolouri</a>'s lab!
-            </li>
             <li>[Mar 2024] <span class="paper-title"><em><a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Maxwell_Logarithmic_Lenses_Exploring_Log_RGB_Data_for_Image_Classification_CVPR_2024_paper.pdf" target="_blank" rel="noopener noreferrer">Logarithmic Lenses: Exploring Log RGB Data for Image Classification</a></em></span> was accepted to <span class="conference-name">CVPR 2024</span></li>
             <li>[Jan 2024] Super thrilled to join
               <a href="https://www.fanlai.me/#publication-list" target="_blank" rel="noopener noreferrer">Prof. Fan Lai</a>'s lab as a research intern!
@@ -617,9 +629,9 @@
               <a href="https://scholar.google.com/citations?user=ZZoGzggAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Prof. Bruce Maxwell</a>'s team as a research assistant!
             </li>
           </ul>
-        </div>
+        </details>
       </div>
-    </div>
+    </section>
 
 <section id="computer-science" class="section">
   <div class="section-inner">
