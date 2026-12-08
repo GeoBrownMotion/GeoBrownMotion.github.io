@@ -10,7 +10,7 @@
 
   <!-- SEO -->
   <title>Ping (Brandy) He — PhD Student, Vanderbilt University</title>
-  <meta name="description" content="Ping He (Brandy), Computer Science PhD student at Vanderbilt University. Research in Machine Learning (Optimal Transport), Efficient Systems, and Generative AI.">
+  <meta name="description" content="Ping He (Brandy), Computer Science PhD student at Vanderbilt University. Research in one- and few-step generative modeling and continual test-time adaptation.">
 
   <link rel="canonical" href="https://geobrownmotion.github.io/">
   <meta name="robots" content="index,follow">
@@ -18,7 +18,7 @@
   <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ping He (Brandy) — PhD Student, Vanderbilt University">
-  <meta property="og:description" content="Research in Machine Learning (Optimal Transport), Efficient Systems, and Generative AI.">
+  <meta property="og:description" content="Research in one- and few-step generative modeling and continual test-time adaptation.">
   <meta property="og:url" content="https://geobrownmotion.github.io/">
   <meta property="og:image" content="https://geobrownmotion.github.io/images/DSCF2546.jpeg">
   <meta name="twitter:card" content="summary_large_image">
@@ -221,6 +221,8 @@
 
     .intro{ margin:24px 0; font-size:clamp(18px,1.5vw,22px); line-height:1.6; max-width:600px; }
     .intro a{ text-decoration:underline; }
+    .image-preamble{ margin-bottom:16px; }
+    .image-section > .intro{ margin:16px 0 0; }
 
     .research-blurb{
       margin:20px 0 28px 0;
@@ -253,51 +255,6 @@
       color:#2a2a2a;
       font-weight:400;
     }
-    .research-tagline-inline{
-      font-weight:700;
-      color:#1a1a1a;
-    }
-    .research-dual-track{
-      display:flex;
-      gap:16px;
-      align-items:center;
-      margin:16px 0;
-      padding:0;
-    }
-    .track-item{
-      flex:1;
-      background:rgba(255,255,255,0.5);
-      border-radius:6px;
-      padding:14px 16px;
-      border:1.5px solid rgba(212,165,116,0.25);
-      transition:all 0.3s ease;
-    }
-    .track-item:hover{
-      background:rgba(255,255,255,0.8);
-      border-color:var(--gold);
-      transform:translateY(-2px);
-      box-shadow:0 4px 12px rgba(212,165,116,0.15);
-    }
-    .track-label{
-      font-size:clamp(14px,1.2vw,16px);
-      font-weight:700;
-      color:#1a1a1a;
-      margin-bottom:8px;
-      letter-spacing:0.3px;
-      text-align:center;
-    }
-    .track-item p{
-      font-size:clamp(14px,1.2vw,16px);
-      line-height:1.65;
-      margin:0;
-      color:#2a2a2a;
-    }
-    .track-divider{
-      font-size:22px;
-      color:var(--gold);
-      font-weight:300;
-      flex-shrink:0;
-    }
     .research-interests-section{
       margin-top:18px;
       padding-top:16px;
@@ -313,12 +270,8 @@
     }
     .research-interests-grid{
       display:grid;
-      grid-template-columns:repeat(3, 1fr);
+      grid-template-columns:repeat(2, 1fr);
       gap:12px;
-    }
-    @media (max-width: 900px){
-      .research-dual-track{ flex-direction:column; gap:12px; }
-      .track-divider{ transform:rotate(90deg); font-size:20px; margin:6px 0; }
     }
     @media (max-width: 850px){
       .research-interests-grid{ grid-template-columns:1fr; }
@@ -341,11 +294,11 @@
       box-shadow:0 4px 8px rgba(212,165,116,0.2);
     }
 
-    .updates-section{ padding:0 3vw 3vw; box-sizing:border-box; }
-    .current-status{ max-width:1800px; margin:0 auto; padding-top:3vw; border-top:1px solid var(--border-light); }
+    .updates-section, .research-section{ padding:0 3vw 3vw; box-sizing:border-box; }
+    .current-status, .research-body{ max-width:1800px; margin:0 auto; padding-top:3vw; border-top:1px solid var(--border-light); }
     .earlier-updates summary{ cursor:pointer; margin-left:20px; color:#666; font-size:clamp(15px,1.3vw,17px); }
     .earlier-updates[open] summary{ margin-bottom:12px; }
-    .current-status h3{ font-size:clamp(22px,2vw,28px); font-weight:700; margin-bottom:16px; color:#1a1a1a; letter-spacing:-0.5px; }
+    .current-status h3, .research-body h3{ font-size:clamp(22px,2vw,28px); font-weight:700; margin-bottom:16px; color:#1a1a1a; letter-spacing:-0.5px; }
     .status-list{ list-style:none; padding-left:40px; }
     .status-list li{
       margin-bottom:12px; position:relative;
@@ -364,6 +317,9 @@
       color:var(--gold);
       font-style:normal;
     }
+    .research-topics{ max-width:38em; padding-left:20px; }
+    .research-topic h4{ font-size:clamp(16px,1.45vw,19px); font-weight:600; margin-bottom:6px; color:#1a1a1a; }
+    .research-topic p{ font-size:clamp(15px,1.3vw,17px); line-height:1.85; margin-bottom:18px; color:#2a2a2a; font-weight:400; }
 
     /* ---------- Footer ---------- */
     .footer{ border-top:1px solid var(--border-light); padding:40px 3vw; margin-top:80px; }
@@ -403,13 +359,10 @@
       .research-blurb p{ font-size:16px; }
       .research-header{ margin-bottom:16px; }
       .research-intro{ font-size:16px; line-height:1.7; }
-      .research-dual-track{ margin:14px 0; gap:14px; }
-      .track-item{ padding:12px 14px; }
-      .track-label{ font-size:15px; margin-bottom:7px; font-weight:700; color:#1a1a1a; text-align:center; }
-      .track-item p{ font-size:15px; }
       .research-interests-section{ margin-top:16px; padding-top:14px; }
       .research-interests-title{ font-size:16px; margin-bottom:10px; }
       .status-list li{ font-size:16px; }
+      .research-topic p{ font-size:16px; }
     }
 
     /* Mobile */
@@ -421,8 +374,8 @@
       .header-social{ justify-content:center; order:3; width:100%; }
 
       .content-card{ flex-direction:column; padding:20px; gap:30px; }
-      .updates-section{ padding:0 20px 20px; }
-      .current-status{ padding-top:20px; }
+      .updates-section, .research-section{ padding:0 20px 20px; }
+      .current-status, .research-body{ padding-top:20px; }
       .image-section{ flex:1; width:100%; max-width:400px; margin:0 auto; }
       .image-caption{ font-size:10px; bottom:5px; right:5px; padding:3px 6px; }
 
@@ -436,28 +389,23 @@
       .research-blurb p{ font-size:15px !important; }
       .research-header{ margin-bottom:14px !important; }
       .research-intro{ font-size:15px !important; line-height:1.7 !important; }
-      .research-dual-track{ flex-direction:column; gap:10px; padding:0; margin:12px 0 !important; }
-      .track-divider{ transform:rotate(90deg); font-size:18px; margin:4px 0; }
-      .track-item{ padding:12px 14px; }
-      .track-label{ font-size:14px !important; margin-bottom:6px !important; font-weight:700 !important; color:#1a1a1a !important; text-align:center !important; }
-      .track-item p{ font-size:14px !important; }
       .research-interests-section{ margin-top:14px !important; padding-top:12px !important; }
       .research-interests-title{ font-size:14px !important; margin-bottom:10px !important; }
       .research-interests-grid{ gap:8px; }
       .research-interest-item{ font-size:14px !important; padding:8px 12px !important; }
 
       .intro, .current-status{ text-align:left; max-width:100%; }
-      .current-status h3{ font-size:20px !important; }
+      .current-status h3, .research-body h3{ font-size:20px !important; }
       .status-list{ padding-left:20px; }
       .status-list li{ font-size:14px !important; line-height:1.7; }
+      .research-topics{ padding-left:0; }
+      .research-topic h4{ font-size:16px; }
+      .research-topic p{ font-size:14px; line-height:1.7; }
 
       .footer-content{ flex-direction:column; gap:20px; text-align:center; }
-      /* Put mottos/intro just above the image with tight spacing */
+      /* Put mottos just above the image with tight spacing */
       .image-preamble{
         margin-bottom: 8px;
-      }
-      .image-preamble .intro{
-        margin: 6px 0 0;
       }
 
       .section{ padding:6vw 4vw; }
@@ -476,16 +424,13 @@
       .research-blurb p{ font-size:14px !important; }
       .research-header{ margin-bottom:12px !important; }
       .research-intro{ font-size:14px !important; line-height:1.65 !important; }
-      .research-dual-track{ gap:8px; margin:10px 0 !important; }
-      .track-divider{ font-size:16px; }
-      .track-item{ padding:10px 12px; }
-      .track-label{ font-size:13px !important; margin-bottom:5px !important; font-weight:700 !important; color:#1a1a1a !important; text-align:center !important; }
-      .track-item p{ font-size:13px !important; }
       .research-interests-section{ margin-top:12px !important; padding-top:10px !important; }
       .research-interests-title{ font-size:13px !important; margin-bottom:8px !important; }
       .research-interest-item{ font-size:12px !important; padding:7px 10px !important; }
-      .current-status h3{ font-size:18px !important; }
+      .current-status h3, .research-body h3{ font-size:18px !important; }
       .status-list li{ font-size:13px !important; }
+      .research-topic h4{ font-size:15px; }
+      .research-topic p{ font-size:13px; }
       .header-nav{ gap:15px; font-size:14px; }
       .header-title{ font-size:22px; }
       .section{ padding:8vw 5vw; }
@@ -540,11 +485,6 @@
       <div class="image-preamble">
         <span class="greeting-motto">rule number 1 true to myself</span>
         <span class="greeting-motto">to recognize a passion, and to live it, without compromise</span>
-        <p class="intro">
-          I'm a <a href="#computer-science">Computer Science</a> &
-          <a href="#statistics">Statistics</a> scientist
-          <span class="intro-note">(CLICK and See Notes)</span>
-        </p>
       </div>
         <div class="image-wrapper">
           <img
@@ -558,6 +498,11 @@
             MMMMMMMY IL VU all about futura fly free 🪐♾️ / 📸 cr: talented genius @grxiao
           </div>
         </div>
+        <p class="intro">
+          I'm a <a href="#computer-science">Computer Science</a> &
+          <a href="#statistics">Statistics</a> scientist
+          <span class="intro-note">(click to see my notes)</span>
+        </p>
       </div>
 
       <div class="text-section">
@@ -570,33 +515,18 @@
       <div class="research-blurb" aria-label="Research summary">
         <div class="research-header">
           <p class="research-intro">
-            <span class="research-tagline-inline">Making GenAI/ML Efficient at Every Scale.</span>
-            I study how to <strong>compute more</strong> with <strong>fewer resources</strong> by co-designing efficient algorithms and systems.
+            My long-term goal is to enable robots and other agents to act in real time and continually adapt after deployment.
+            To this end, I study <strong>one- and few-step generative modeling</strong> and <strong>continual test-time adaptation</strong>.
           </p>
-        </div>
-
-        <div class="research-dual-track">
-          <div class="track-item">
-            <div class="track-label">Theory → Algorithm</div>
-            <p>Optimizing models through <strong>mathematical statistics theory</strong>
-            (e.g., efficient linear attention)</p>
-          </div>
-
-          <div class="track-divider">↔</div>
-
-          <div class="track-item">
-            <div class="track-label">System → Infrastructure</div>
-            <p>Accelerating deployment with <strong>practical systems</strong>
-            (e.g., low-latency serving system for T2I/T2V diffusion models)</p>
-          </div>
         </div>
 
         <div class="research-interests-section">
           <div class="research-interests-title">Research Interests</div>
           <div class="research-interests-grid">
-            <div class="research-interest-item">Generative Modeling (ImageGen/VideoGen)</div>
-            <div class="research-interest-item">Efficient Generative AI Systems</div>
-            <div class="research-interest-item">Mathematical Representation Learning</div>
+            <div class="research-interest-item">One- and Few-Step Generative Modeling</div>
+            <div class="research-interest-item">Post-Training of Video Generation Models</div>
+            <div class="research-interest-item">Continual Test-Time Adaptation</div>
+            <div class="research-interest-item">Efficient Inference for Diffusion and World-Action Models</div>
           </div>
         </div>
       </div>
@@ -630,6 +560,30 @@
             </li>
           </ul>
         </details>
+      </div>
+    </section>
+
+    <section class="research-section" aria-label="Research">
+      <div class="research-body">
+        <h3>Research:</h3>
+        <div class="research-topics">
+          <div class="research-topic">
+            <h4>One- and Few-Step Generative Modeling</h4>
+            <p>I use <strong>optimal transport</strong> to analyze and train one-step generative models. <span class="paper-title"><em><a href="https://arxiv.org/abs/2603.12366" target="_blank" rel="noopener noreferrer">Sinkhorn-Drifting</a></em></span> (AAAI 2027) establishes a theoretical link between Drifting Models and the Wasserstein gradient flow of the Sinkhorn divergence: the drifting field is recovered with a single Sinkhorn iteration. With converged entropic optimal-transport couplings, zero drift implies that the model and data distributions match, which resolves an identifiability gap in the original formulation. <span class="paper-title"><em><a href="https://arxiv.org/abs/2509.22592" target="_blank" rel="noopener noreferrer">OT-MeanFlow3D</a></em></span> (WACV 2027) introduces latent-conditioned MeanFlow training with exact point-level optimal-transport matching for one-step 3D point cloud generation and completion.</p>
+          </div>
+          <div class="research-topic">
+            <h4>Post-Training of Video Generation Models</h4>
+            <p>As a research scientist intern at Visko, I led the <strong>post-training</strong> of <span class="paper-title"><em><a href="https://arxiv.org/abs/2607.26694" target="_blank" rel="noopener noreferrer">Visko Orbis 1.0</a></em></span> (arXiv 2026), a real-time interactive long video generation system (4K, 24 FPS) built on a chunk-wise autoregressive generator. After guidance distillation, the post-training pipeline distills the generator to four denoising steps through consistency distillation and distribution matching distillation (DMD) on self-generated histories, and then applies GRPO with visual-quality, motion-quality, and text–video alignment rewards. A reward from a frozen latent world model (V-JEPA 2), which scores whether each generated chunk is a plausible continuation of its context, is optimized jointly with DMD. <em>PhysDMD</em> (under review) augments DMD for autoregressive video generation with supervision from a frozen latent world model, calibrated against paired real trajectories.</p>
+          </div>
+          <div class="research-topic">
+            <h4>Continual Test-Time Adaptation</h4>
+            <p>As a student researcher at Toyota InfoTech Labs, I study <strong>continual test-time adaptation</strong> under recurring distribution shifts. <em>Neuromodulatory Memory</em> (under review) stores and reuses adaptation states in a bounded memory bank: each state is a residual adapter on a shared frozen backbone, stored with low-bit quantization of the adapter parameters and any retained optimizer states; keys derived from frozen-backbone features guide online state allocation and retrieval without domain labels. The method is evaluated on image classification, semantic segmentation, and mathematical reasoning with LLMs. I believe the parameters a model adapts at test time are a form of memory: retaining them as compressed states in a bounded memory, rather than overwriting a single set of weights, allows the model to reuse an earlier adaptation when its distribution recurs, as when a robot returns to a familiar environment or an agent resumes an earlier task.</p>
+          </div>
+          <div class="research-topic">
+            <h4>Efficient Inference for Diffusion and World-Action Models</h4>
+            <p>I also work on <strong>efficient inference</strong>. <span class="paper-title"><em><a href="https://arxiv.org/abs/2607.12121" target="_blank" rel="noopener noreferrer">FlashDiff</a></em></span> (arXiv 2026) is a multi-GPU diffusion model serving system that skips denoising steps for latent regions with low refinement activity and reallocates the saved compute across concurrent requests. <em>Spec-WAM</em> (under review) studies speculative inference for world-action models.</p>
+          </div>
+        </div>
       </div>
     </section>
 
