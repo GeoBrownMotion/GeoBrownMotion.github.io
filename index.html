@@ -178,24 +178,19 @@
       box-sizing:border-box;
     }
 
-    .image-section{ flex:0 0 45%; max-width:none; }
+    .image-section{ flex:0 0 max(38%, 430px); max-width:none; }
     .image-wrapper{ position:relative; display:inline-block; width:100%; }
     .profile-image{
       width:100%; height:auto; display:block; max-height:70vh;
       object-fit:cover; object-position:center; transition:transform .3s ease, filter .3s ease;
     }
     .profile-image:hover{ transform:scale(1.05); filter:grayscale(30%); }
-    .intro-note{
-      display:block;          /* 换行 */
-      font-size:0.85em;       /* 字体更小 */
-      color:#666;             /* 低调一点的灰色，可按需调整 */
-      margin-top:4px;
-    }
+    .intro-note{ color:#888; white-space:nowrap; }
     .image-caption{
-      position:absolute; bottom:10px; right:10px; color:#fff; font-size:11px;
+      position:absolute; bottom:10px; right:10px; color:#fff; font-size:10px;
       font-family:'IBM Plex Mono', monospace; font-weight:400;
       background:rgba(0,0,0,.5); padding:4px 8px; border-radius:3px; backdrop-filter:blur(5px);
-      letter-spacing:.3px; text-shadow:0 1px 2px rgba(0,0,0,.8);
+      text-shadow:0 1px 2px rgba(0,0,0,.8);
     }
 
     .text-section{ flex:1; max-width:none; padding-right:5vw; }
@@ -218,10 +213,10 @@
     }
     .greeting-motto{ display:block; font-size:17px; color:#999; font-weight:400; font-style:italic; margin-top:8px; letter-spacing:.2px; }
 
-    .intro{ margin:24px 0; font-size:clamp(18px,1.5vw,22px); line-height:1.6; max-width:600px; }
-    .intro a{ text-decoration:underline; }
+    .intro{ margin:24px 0; font-size:16px; line-height:1.6; max-width:600px; color:#444; }
+    .intro a{ color:inherit; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; }
     .image-preamble{ margin-bottom:16px; }
-    .image-section > .intro{ margin:16px 0 0; }
+    .image-section > .intro{ margin:14px 0 0; }
 
     .research-blurb{
       margin:20px 0 0;
@@ -299,6 +294,7 @@
     /* Tablet */
     @media (max-width: 1024px) and (min-width: 769px){
       .content-card{ gap:3vw; padding:2.5vw; }
+      .image-section{ flex-basis:45%; }
       .text-section{ padding-right:2vw; }
       .greeting{ font-size:28px; }
       .greeting-subtitle{ font-size:17px; }
@@ -425,12 +421,12 @@
             decoding="async"
             fetchpriority="high">
           <div class="image-caption">
-            MMMMMMMY IL VU all about futura fly free 🪐♾️ / 📸 cr: talented genius @grxiao
+            <span class="nowrap">MMMMMMMY IL VU all about futura fly free 🪐♾️ /</span> <span class="nowrap">📸 cr: talented genius @grxiao</span>
           </div>
         </div>
         <p class="intro">
           I'm a <a href="#computer-science">Computer Science</a> &
-          <a href="#statistics">Statistics</a> scientist
+          <a href="#statistics">Statistics</a> student
           <span class="intro-note">(click to see my notes)</span>
         </p>
       </div>
