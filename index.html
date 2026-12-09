@@ -475,18 +475,22 @@
             <p class="topic-paper"><span class="paper-title"><em><a href="https://arxiv.org/abs/2509.22592" target="_blank" rel="noopener noreferrer">OT-MeanFlow3D</a></em></span> (<span class="conference-name">WACV 2027</span>) introduces <strong>latent-conditioned MeanFlow</strong> training with exact point-level optimal-transport matching for one-step 3D point cloud generation and completion.</p>
           </div>
           <div class="research-topic">
+            <h4>Efficient Inference for Diffusion and World-Action Models</h4>
+            <p class="topic-lead">I also work on <strong>efficient inference</strong>.</p>
+            <p class="topic-paper"><span class="paper-title"><em><a href="https://arxiv.org/abs/2607.12121" target="_blank" rel="noopener noreferrer">FlashDiff</a></em></span> (arXiv 2026) is a multi-GPU <strong>diffusion model serving</strong> system that skips denoising steps for latent regions with low refinement activity and reallocates the saved compute across concurrent requests.</p>
+            <p class="topic-paper"><em>Spec-WAM</em> (under review) studies <strong>speculative inference</strong> for world-action models.</p>
+          </div>
+          <div class="research-topic">
+            <h4>Continual Test-Time Adaptation</h4>
+            <p class="topic-lead">As a student researcher at Toyota InfoTech Labs, I study <strong>continual test-time adaptation</strong> under <strong>recurring distribution shifts</strong>.</p>
+            <p class="topic-paper"><em>Neuromodulatory Memory</em> (under review) stores adaptation states in a <strong>bounded memory bank</strong> and retrieves them with keys derived from frozen-backbone features, without domain labels.</p>
+            <p>I believe the parameters a model adapts at test time are a form of memory: retaining them allows the model to reuse an earlier adaptation when its distribution recurs, as when a robot returns to a familiar environment or an agent resumes an earlier task.</p>
+          </div>
+          <div class="research-topic">
             <h4>Post-Training of Video Generation Models</h4>
             <p class="topic-lead">As a research scientist intern at Visko, I study the <strong>post-training</strong> of <strong>autoregressive video generation models</strong> with distillation and reinforcement learning.</p>
             <p class="topic-paper"><span class="paper-title"><em><a href="https://arxiv.org/abs/2607.26694" target="_blank" rel="noopener noreferrer">Visko Orbis 1.0</a></em></span> (arXiv 2026) is a real-time interactive long video generation system (4K, 24 FPS). I led its post-training, which distills the generator to four denoising steps and then applies <strong>GRPO</strong> with visual-quality, motion-quality, and text–video alignment rewards.</p>
             <p class="topic-paper"><em>PhysDMD</em> (under review) augments <strong>distribution matching distillation</strong> for autoregressive video generation with supervision from a frozen latent world model.</p>
-          </div>
-          <div class="research-topic">
-            <h4>Continual Test-Time Adaptation</h4>
-            <p>As a student researcher at Toyota InfoTech Labs, I study <strong>continual test-time adaptation</strong> under recurring distribution shifts. <em>Neuromodulatory Memory</em> (under review) stores and reuses adaptation states in a bounded memory bank: each state is a residual adapter on a shared frozen backbone, stored with low-bit quantization of the adapter parameters and any retained optimizer states; keys derived from frozen-backbone features guide online state allocation and retrieval without domain labels. The method is evaluated on image classification, semantic segmentation, and mathematical reasoning with LLMs. I believe the parameters a model adapts at test time are a form of memory: retaining them as compressed states in a bounded memory, rather than overwriting a single set of weights, allows the model to reuse an earlier adaptation when its distribution recurs, as when a robot returns to a familiar environment or an agent resumes an earlier task.</p>
-          </div>
-          <div class="research-topic">
-            <h4>Efficient Inference for Diffusion and World-Action Models</h4>
-            <p>I also work on <strong>efficient inference</strong>. <span class="paper-title"><em><a href="https://arxiv.org/abs/2607.12121" target="_blank" rel="noopener noreferrer">FlashDiff</a></em></span> (arXiv 2026) is a multi-GPU diffusion model serving system that skips denoising steps for latent regions with low refinement activity and reallocates the saved compute across concurrent requests. <em>Spec-WAM</em> (under review) studies speculative inference for world-action models.</p>
           </div>
         </div>
       </div>
@@ -506,6 +510,11 @@
               <span class="pub-title">OT-MeanFlow3D: Bridging Optimal Transport and Meanflow for Efficient 3D Point Cloud Generation</span>
               <span class="pub-authors">Elaheh Akbari, Shansita Sharma, <strong>Ping He</strong>, Ahmadreza Moradipari, Kyungtae Han, Hamed Pirsiavash, Yikun Bai, Soheil Kolouri</span>
               <span class="pub-venue"><span class="conference-name">WACV 2027</span> · <a href="https://arxiv.org/abs/2509.22592" target="_blank" rel="noopener noreferrer">arXiv</a></span>
+            </li>
+            <li>
+              <span class="pub-title">Better Datasets Start From RefineLab: Automatic Optimization for High-Quality Dataset Refinement</span>
+              <span class="pub-authors">Xiaonan Luo, Yue Huang, <strong>Ping He</strong>, Xiangliang Zhang</span>
+              <span class="pub-venue"><span class="conference-name">AAAI 2026</span> · <a href="https://arxiv.org/abs/2511.06530" target="_blank" rel="noopener noreferrer">arXiv</a></span>
             </li>
             <li>
               <span class="pub-title">Compact Neuromodulatory Memory for Continual Test-Time Adaptation</span>
@@ -546,6 +555,9 @@
           <li>[Dec 2026] <span class="paper-title"><em><a href="https://arxiv.org/abs/2603.12366" target="_blank" rel="noopener noreferrer">Sinkhorn-Drifting Generative Models</a></em></span> was accepted to <span class="conference-name">AAAI 2027</span></li>
           <li>[Dec 2026] Passed my Ph.D. preliminary exam and advanced to candidacy!</li>
           <li>[Oct 2026] <span class="paper-title"><em><a href="https://arxiv.org/abs/2509.22592" target="_blank" rel="noopener noreferrer">OT-MeanFlow3D: Bridging Optimal Transport and Meanflow for Efficient 3D Point Cloud Generation</a></em></span> was accepted to <span class="conference-name">WACV 2027</span></li>
+          <li>[May 2026] Super excited to be mentored by
+            <a href="https://scholar.google.com/citations?user=9ajdZaEAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Prof. Zhengzhong Tu</a> as a research scientist intern at <a href="https://www.visko.ai/" target="_blank" rel="noopener noreferrer">Visko</a>!
+          </li>
           <li>[Nov 2025] <span class="paper-title"><em><a href="https://arxiv.org/abs/2511.06530" target="_blank" rel="noopener noreferrer">Better Datasets Start From RefineLab: Automatic Optimization for High-Quality Dataset Refinement</a></em></span> was accepted to <span class="conference-name">AAAI 2026</span></li>
           <li>[May 2025] Soooooo happy and glad to join
             <a href="https://skolouri.github.io/" target="_blank" rel="noopener noreferrer">Prof. Soheil Kolouri</a>'s lab!
