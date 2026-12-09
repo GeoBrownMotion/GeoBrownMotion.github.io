@@ -272,6 +272,11 @@
     .pub-note{ font-size:15px; color:#666; }
     .research-topic h4{ font-size:clamp(16px,1.45vw,19px); font-weight:600; margin-bottom:6px; color:#1a1a1a; }
     .research-topic p{ font-size:clamp(15px,1.3vw,17px); line-height:1.85; margin-bottom:18px; color:#2a2a2a; font-weight:400; }
+    .research-topic p.topic-lead{ margin-bottom:10px; }
+    .research-topic p.topic-paper{ margin-bottom:10px; }
+    .research-topic p.topic-paper:last-child{ margin-bottom:22px; }
+    .research-topic p.topic-paper{ position:relative; padding-left:20px; }
+    .research-topic p.topic-paper:before{ content:"•"; position:absolute; left:0; color:#666; }
 
     /* ---------- Footer ---------- */
     .footer{ border-top:1px solid var(--border-light); padding:40px 3vw; margin-top:80px; }
@@ -465,7 +470,9 @@
         <div class="research-topics">
           <div class="research-topic">
             <h4>One- and Few-Step Generative Modeling</h4>
-            <p>I use <strong>optimal transport</strong> to analyze and train one-step generative models. <span class="paper-title"><em><a href="https://arxiv.org/abs/2603.12366" target="_blank" rel="noopener noreferrer">Sinkhorn-Drifting</a></em></span> (<span class="conference-name">AAAI 2027</span>) establishes a theoretical link between Drifting Models and the Wasserstein gradient flow of the Sinkhorn divergence: the drifting field is recovered with a single Sinkhorn iteration. With converged entropic optimal-transport couplings, zero drift implies that the model and data distributions match, which resolves an identifiability gap in the original formulation. <span class="paper-title"><em><a href="https://arxiv.org/abs/2509.22592" target="_blank" rel="noopener noreferrer">OT-MeanFlow3D</a></em></span> (<span class="conference-name">WACV 2027</span>) introduces latent-conditioned MeanFlow training with exact point-level optimal-transport matching for one-step 3D point cloud generation and completion.</p>
+            <p class="topic-lead">I use <strong>optimal transport</strong> to analyze and train <strong>one-step generative models</strong>.</p>
+            <p class="topic-paper"><span class="paper-title"><em><a href="https://arxiv.org/abs/2603.12366" target="_blank" rel="noopener noreferrer">Sinkhorn-Drifting</a></em></span> (<span class="conference-name">AAAI 2027</span>) establishes a theoretical link between Drifting Models and the Wasserstein gradient flow of the Sinkhorn divergence.</p>
+            <p class="topic-paper"><span class="paper-title"><em><a href="https://arxiv.org/abs/2509.22592" target="_blank" rel="noopener noreferrer">OT-MeanFlow3D</a></em></span> (<span class="conference-name">WACV 2027</span>) introduces <strong>latent-conditioned MeanFlow</strong> training with exact point-level optimal-transport matching for one-step 3D point cloud generation and completion.</p>
           </div>
           <div class="research-topic">
             <h4>Post-Training of Video Generation Models</h4>
